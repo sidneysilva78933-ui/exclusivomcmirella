@@ -1,0 +1,6 @@
+{
+  "name": "Membro Master — Chat Exclusivo MC Mirella",
+  "description": "Experiência interativa em formato de chat para o convite exclusivo Membro Master: 1 ano de acesso ao conteúdo exclusivo e 1 videochamada mensal por R$ 9,90 em pagamento único.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
